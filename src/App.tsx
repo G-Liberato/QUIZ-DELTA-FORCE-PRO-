@@ -25,7 +25,7 @@ import { motion, AnimatePresence } from 'motion/react';
 // ==========================================
 // CONFIGURAÇÃO DO REDIRECIONAMENTO FINAL
 // ==========================================
-const REDIRECT_URL = "https://pay.hotmart.com/delta-force-loadouts-pro"; // Substitua pelo seu link de vendas
+const REDIRECT_URL = "https://deltaforcepro.vercel.app"; // Link de redirecionamento final
 // ==========================================
 
 type Profile = 'rush' | 'sniper' | 'support' | 'flex';
