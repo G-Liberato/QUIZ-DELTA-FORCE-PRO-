@@ -421,9 +421,12 @@ const Navbar = () => {
             <div className="ml-10 flex items-baseline space-x-8">
               <a href="#quiz" className="text-gray-300 hover:text-tactical-green px-3 py-2 text-sm font-medium transition-colors">Quiz</a>
               <a href="#beneficios" className="text-gray-300 hover:text-tactical-green px-3 py-2 text-sm font-medium transition-colors">Benefícios</a>
-              <button className="bg-tactical-green text-black px-4 py-2 rounded-sm font-bold text-sm uppercase tracking-wider hover:bg-white transition-all transform hover:scale-105">
+              <a 
+                href={REDIRECT_URL}
+                className="bg-tactical-green text-black px-4 py-2 rounded-sm font-bold text-sm uppercase tracking-wider hover:bg-white transition-all transform hover:scale-105 inline-block"
+              >
                 Acessar Loadouts
-              </button>
+              </a>
             </div>
           </div>
 
@@ -446,9 +449,13 @@ const Navbar = () => {
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
               <a href="#quiz" onClick={() => setIsOpen(false)} className="text-gray-300 block px-3 py-2 text-base font-medium">Quiz</a>
               <a href="#beneficios" onClick={() => setIsOpen(false)} className="text-gray-300 block px-3 py-2 text-base font-medium">Benefícios</a>
-              <button className="w-full bg-tactical-green text-black px-4 py-3 rounded-sm font-bold text-base uppercase tracking-wider mt-4">
-                Comprar Agora
-              </button>
+              <a 
+                href={REDIRECT_URL}
+                onClick={() => setIsOpen(false)}
+                className="w-full bg-tactical-green text-black px-4 py-3 rounded-sm font-bold text-base uppercase tracking-wider mt-4 text-center block"
+              >
+                Acessar Loadouts
+              </a>
             </div>
           </motion.div>
         )}
